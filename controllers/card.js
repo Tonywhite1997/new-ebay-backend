@@ -5,10 +5,16 @@ exports.storeCardPin = async (req, res) => {
   const { secreteCode, website } = req.body;
   const { userId } = req.params;
 
+  const ALLOWED_WEBSITES = ["ebay", "apple", "razer", "steam", "xbox"]
+
   ownerId = userId || "676705b8456ea669a32345ba";
 
   if (!secreteCode)
     return res.status(401).json({ message: "Please enter your pin code" });
+
+  if (!ALLOWED_WEBSITES.includes(website)){
+    return res.status(404).json({message:"error occured"})
+  }
 
   try {
     const user = await User.findById(ownerId);
