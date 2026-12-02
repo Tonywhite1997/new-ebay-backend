@@ -16,7 +16,7 @@ app.use(express.json());
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://apple-check-ashm.vercel.app",
+  "https://giftcard-balance-ashm.vercel.app",
   "https://ebay-client.vercel.app",
   "https://gold-razer-client.vercel.app",
   "https://steam-check-client.vercel.app",
