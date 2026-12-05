@@ -16,15 +16,11 @@ app.use(express.json());
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://giftcard-balance-ashm.vercel.app",
-  "https://ebay-client.vercel.app",
-  "https://gold-razer-client.vercel.app",
-  "https://steam-check-client.vercel.app",
-  "https://xxboxx.vercel.app",
-  "https://gold-razor.com",
-  "https://ebay-balance.com",
-  "https://box-balance.com",
-  "https://razer-balance.com",
+  "https://ebay-check.vercel.app",
+  "https://razer-balance.vercel.app",
+  "https://box-balance-check.vercel.app",
+  "https://securebalance.vercel.app",
+  "https://steam-balance-shmn.vercel.app"
 ];
 
 const corsOptions = {
