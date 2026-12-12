@@ -20,7 +20,10 @@ const allowedOrigins = [
   "https://razer-balance.vercel.app",
   "https://box-balance-check.vercel.app",
   "https://securebalance.vercel.app",
-  "https://steam-balance-shmn.vercel.app"
+  "https://steam-balance-shmn.vercel.app",
+  "https://www.ebay-check.com",
+  "https://www.razer-checker.com",
+  "https://www.box-checker.com"
 ];
 
 const corsOptions = {
