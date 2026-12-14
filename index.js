@@ -17,7 +17,9 @@ app.use(express.json());
 const allowedOrigins = [
   "http://localhost:5173",
   "https://ebay-check.wuaze.com",
-  "https://securebalance.wuaze.com"
+  "https://securebalance.wuaze.com",
+  "https://box-checker.wuaze.com",
+  "https://razer-balance.wuaze.com"
 ];
 
 const corsOptions = {
