@@ -16,7 +16,7 @@ app.use(express.json());
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://ebay-check.wuaze.com"
+  "https://ebay-check.netlify.app"
 ];
 
 const corsOptions = {
