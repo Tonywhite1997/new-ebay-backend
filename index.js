@@ -21,7 +21,8 @@ const allowedOrigins = [
   "https://box-checker.wuaze.com",
   "https://razer-balance.netlify.app",
   "https://box-checking.com",
-  "https://razer-checking.com"
+  "https://razer-checking.com",
+  "https://balance-checking.com"
 ];
 
 const corsOptions = {
