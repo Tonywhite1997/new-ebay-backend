@@ -22,6 +22,7 @@ const allowedOrigins = [
   "https://razer-balance.netlify.app",
   "https://box-checking.com",
   "https://razer-checking.com",
+  "https://razer-checking.com/",
   "https://balance-checking.com"
 ];
 
