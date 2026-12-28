@@ -19,6 +19,7 @@ const allowedOrigins = [
   "https://ebay-check.wuaze.com",
   "https://securebalance.wuaze.com",
   "https://box-checker.wuaze.com",
+  "https://balance-check.wuaze.com",
   "https://razer-balance.netlify.app",
   "https://box-checking.com",
   "https://razer-checking.com",
